@@ -1,9 +1,14 @@
+# Baseline Programming Information
+
 # General Arduino Tutorial
 This folder is intended for those with little to no programming or Arduino knowledge as a quick start to some devices being used on the project.
 
 ## The Development Board
-Assuming this is your first time laying eyes on an Ardunio-based controller, here is a quick tour around a basic Arduino Uno:  
-* 
+Assuming this is your first time laying eyes on an Arduino-based controller, here is a quick tour around a basic Arduino Uno:  
+
+#### The Pins
+![image](https://user-images.githubusercontent.com/79154150/192011075-582185b7-b0fd-4afd-ac69-7ff3a9a7de8d.png)
+
 
 ## Setup
 
