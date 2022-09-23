@@ -9,13 +9,17 @@ Assuming this is your first time laying eyes on an Arduino-based controller, her
 ### The Microcontroller
 <img src="https://user-images.githubusercontent.com/79154150/192012023-2956ba96-b6e4-4b34-9516-45e24894586a.png" width="300"><br />
 Central to most development boards is the microcontroller itself, in this case for an Arduino Uno an Atmel ATmega328p. This is the chip that is programmed and performs all the logical operations we want. The surrounding board space is solely for interfacing easily with the chip, as we will see. The ATmega328p is a 5V logic chip that comes equipped with 13 digital pins, 6 analog pins, and a few pins for serial communication, such as UART, I2C, and SPI.<br />
+<br />
 For our purposes, we will never be using just the chip directly, as there is plenty of supporting circuitry that will need to be developed, and the Arduino development board already provides that functionality for us.
 
 ### The Pins
 <img src="https://user-images.githubusercontent.com/79154150/192011075-582185b7-b0fd-4afd-ac69-7ff3a9a7de8d.png" width="300"><br />
 First, the digital pins. These pins provide basic on or off functionality to a circuit, controlled entirely through software. They can be used to detect on or off states as well. <br />
+<br />
 For output, an ATmega328p will provide 5V, at a max of 40mA. This is enough power to turn on simple LED's, but should not be use to drive higher power devices like servos. Using the digital pins as outputs should be used as triggers for other parts of a circuit, such as being connected to a MOSFET, to provide higher power switching. <br />
+<br />
 For input, a microcontroller can sense certain ranges of voltage to be considered "high" or "low". For an ATmega328p, logical HIGH is considered whenever the input voltage is higher than 3V, while below this range it is considered a logical LOW input. Any higher input voltage than 5.5V is too high for this device, and risks damaging the pins. <br />
+<br />
 For interfacing with off the shelf sensors, most will state their logic values. Some may fully accept and work with 5V output logic, however others may be damaged by it. It is best to read the datasheet for the sensor to understand what logic range it can work with. <br />
 <br />
 Additionally, there are _analog pins_ available to use. Analog pins are most often used to receive analog input signals, from something like a potentiometer. These pins compare an input voltage to an internal reference to produce a value between 0 and 1024. The meanings behind these values are more advanced topics that are typically covered in an embedded systems class. For now, all software can just be compared against the expected ranges of these values.
