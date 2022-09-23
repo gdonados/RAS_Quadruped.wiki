@@ -29,7 +29,7 @@ Additionally, there are _analog pins_ available to use. Analog pins are most oft
 Using the Arduino development board, there are a few options we have to power it:
 - Plugging in a USB-B cable
 - Plugging in a DC barrel jack
-- Wiring an input to the Vin terminal
+- Wiring an input to the Vin terminal<br />
 For all of these methods, a range of _7V-12V_ must be provided for the board to function properly. Laptop power to the USB-B will be sufficient. Below 7V may not provide enough power to the board and above 12V runs the risk of damaging the board.
 ## Setup
 
