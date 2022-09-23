@@ -32,7 +32,8 @@ Using the Arduino development board, there are a few options we have to power it
 - Wiring an input to the Vin terminal  
 <br />
 For all of these methods, a range of 7V-12V must be provided for the board to function properly. Laptop power to the USB-B will be sufficient. Below 7V may not provide enough power to the board and above 12V runs the risk of damaging the board.
-<br />
+<br />  
+
 ## Setup/Programming the board
 To program these Arduino boards, there a few things necessary to have:
 - A USB-B cable
@@ -41,7 +42,8 @@ To program these Arduino boards, there a few things necessary to have:
 The IDE we will be using the Arduino IDE, as it was built to run specifically with these boards and has a plethora of libraries to make use of. There are other options that are better for programming overall, like PlatformIO, however we will stick with the basics.<br />
 
 
-<br />
+<br />  
+
 ## Important Functions
 
 ## Programming Blink
