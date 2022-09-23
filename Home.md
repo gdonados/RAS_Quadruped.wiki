@@ -10,7 +10,7 @@ Assuming this is your first time laying eyes on an Arduino-based controller, her
 
 
 ### The Pins
-![image](https://user-images.githubusercontent.com/79154150/192011075-582185b7-b0fd-4afd-ac69-7ff3a9a7de8d.png = 250x250)
+![image](https://user-images.githubusercontent.com/79154150/192011075-582185b7-b0fd-4afd-ac69-7ff3a9a7de8d.png =250x250)
 
 
 ## Setup
