@@ -17,14 +17,16 @@ First, the digital pins. These pins provide basic on or off functionality to a c
 For output, an ATmega328p will provide 5V, at a max of 40mA. This is enough power to turn on simple LED's, but should not be use to drive higher power devices like servos. Using the digital pins as outputs should be used as triggers for other parts of a circuit, such as being connected to a MOSFET, to provide higher power switching. <br />
 For input, a microcontroller can sense certain ranges of voltage to be considered "high" or "low". For an ATmega328p, logical HIGH is considered whenever the input voltage is higher than 3V, while below this range it is considered a logical LOW input. Any higher input voltage than 5.5V is too high for this device, and risks damaging the pins. <br />
 For interfacing with off the shelf sensors, most will state their logic values. Some may fully accept and work with 5V output logic, however others may be damaged by it. It is best to read the datasheet for the sensor to understand what logic range it can work with. <br />
+<br />
+Additionally, there are _analog pins_ available to use. Analog pins are most often used to receive analog input signals, from something like a potentiometer. These pins compare an input voltage to an internal reference to produce a value between 0 and 1024. The meanings behind these values are more advanced topics that are typically covered in an embedded systems class. For now, all software can just be compared against the expected ranges of these values.
 
 ### Powering the board
 <img src="https://user-images.githubusercontent.com/79154150/192020971-8c6f54a7-18ea-4101-ab83-0a1c2405733e.png" width="300"><br />
 Using the Arduino development board, there are a few options we have to power it:
-- Plugging in a USB-A cable
+- Plugging in a USB-B cable
 - Plugging in a DC barrel jack
 - Wiring an input to the Vin terminal
-For 
+For all of these methods, a range of _7V-12V_ must be provided for the board to function properly. Laptop power to the USB-B will be sufficient. Below 7V may not provide enough power to the board and above 12V runs the risk of damaging the board.
 ## Setup
 
 ## Important Functions
