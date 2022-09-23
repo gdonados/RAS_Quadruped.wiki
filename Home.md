@@ -7,6 +7,7 @@ This folder is intended for those with little to no programming or Arduino knowl
 Assuming this is your first time laying eyes on an Arduino-based controller, here is a quick tour around a basic Arduino Uno:  
 
 ### The Microcontroller
+<img src="https://user-images.githubusercontent.com/79154150/192012023-2956ba96-b6e4-4b34-9516-45e24894586a.png" width="300">
 
 
 ### The Pins
