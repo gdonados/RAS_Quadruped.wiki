@@ -19,11 +19,12 @@ For input, a microcontroller can sense certain ranges of voltage to be considere
 For interfacing with off the shelf sensors, most will state their logic values. Some may fully accept and work with 5V output logic, however others may be damaged by it. It is best to read the datasheet for the sensor to understand what logic range it can work with. <br />
 
 ### Powering the board
-<img src="https://user-images.githubusercontent.com/79154150/192019419-9cc224d9-0477-432d-9fff-afe695d14cc1.png" width="300"><br />
+<img src="https://user-images.githubusercontent.com/79154150/192020971-8c6f54a7-18ea-4101-ab83-0a1c2405733e.png" width="300"><br />
 Using the Arduino development board, there are a few options we have to power it:
 - Plugging in a USB-A cable
 - Plugging in a DC barrel jack
-- Wiring an input to the Vin or 5V terminals 
+- Wiring an input to the Vin terminal
+For 
 ## Setup
 
 ## Important Functions
