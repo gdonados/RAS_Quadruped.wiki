@@ -44,8 +44,8 @@ The IDE we will be using the Arduino IDE, as it was built to run specifically wi
 <br />
 To download the Arduino IDE, please go to this link and follow the instructions for your OS: <a href="https://www.arduino.cc/en/software">Link</a> <br />
 <br />
-After the installation completes, the following screen should open:
-<img src="https://user-images.githubusercontent.com/79154150/193323916-6e1e32f8-ae55-4ebe-b154-9a49a6ea444c.png" width="300"><br />
+After the installation completes, the following screen should open:<br />
+<img src="https://user-images.githubusercontent.com/79154150/193323916-6e1e32f8-ae55-4ebe-b154-9a49a6ea444c.png" width="600"><br />
 
 
 <br />  
