@@ -41,6 +41,8 @@ To program these Arduino boards, there a few things necessary to have:
 - An IDE for writing the code/uploading the code  
 <br />
 The IDE we will be using the Arduino IDE, as it was built to run specifically with these boards and has a plethora of libraries to make use of. There are other options that are better for programming overall, like PlatformIO, however we will stick with the basics.<br />
+<br />
+To download the Arduino IDE, please go to this link and follow the instructions for your OS: <a href="[url](https://www.arduino.cc/en/software)">Link</a> <br />
 
 
 <br />  
