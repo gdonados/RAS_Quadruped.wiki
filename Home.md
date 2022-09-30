@@ -54,7 +54,16 @@ Assuming you are using just an Arduino Uno, go to Tools -> Board -> Arduino AVR 
 <br />
 **Note: This process extends to "knockoff" boards as well, like an Elegoo, as long as the chip is the same it will work**<br />
 <br />
-Next, we need to set the COM port our board is connected to. This will set up serial communication to upload the code to the microcontroller. To do this, go to Tools -> Ports -> Select the COM port of the board. **The COM port for the Arduino will not show up if it is not plugged in.** 
+Next, we need to set the COM port our board is connected to. This will set up serial communication to upload the code to the microcontroller. To do this, go to Tools -> Ports -> Select the COM port of the board. **The COM port for the Arduino will not show up if it is not plugged in.** If multiple boards are plugged in, they will all appear on this port list, so be sure you select the correct one.<br />
+<br />
+To go about uploading the code to the board, there are only 2 buttons needed. In the top left of the IDE, you should see the _Compile_ and _Upload_ buttons:
+<img src="https://user-images.githubusercontent.com/79154150/193325522-1a621be3-5789-45e6-b0d2-c49413f51885.png" width="600"><br />
+<br />
+The compile button, on the left, will ensure that the code written does not break any defined rules of the language, or _syntax_. If the code is written correctly, the bottom of the screen should have the text "Done Compiling", and will output some memory usage statistics in the terminal. <br />
+<br />
+The upload button on the right will upload the code to the microcontroller. If it compiles properly, the functionality you wrote should be seen on the board.<br />
+<br />
+Note: The upload process also recompiles the code, so if you are uploading there is no need to compile separately before hand.
 ## Important Functions
 
 ## Programming Blink
