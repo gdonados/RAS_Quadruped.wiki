@@ -67,9 +67,9 @@ The upload button on the right will upload the code to the microcontroller. If i
 ## Structure of an Arduino Program
 In a fresh program, 2 functions will be already implemented for you: _setup()_ and _loop()_. These functions have pre-defined behavior specific to Arduino, and should exist in every program.<br />
 <br />
-**setup():**Set of code to run only once at the beginning of the program. This will run on board power-on, and never again. Often this is used to set up serial communications as well as initialize variables and other functions.
+**setup():** Set of code to run only once at the beginning of the program. This will run on board power-on, and never again. Often this is used to set up serial communications as well as initialize variables and other functions.
 <br />
-**loop():**Contains the code to run infinitely. Anything contained within the brackets of this function will run repeatedly as long as the board is powered.<br />
+**loop():** Contains the code to run infinitely. Anything contained within the brackets of this function will run repeatedly as long as the board is powered.<br />
 <br />
 Your own, custom functions can be added to contain any behavior you desire. The setup and execution of these functions is covered in the Baseline Programming Information section.
 ## Programming Blink
