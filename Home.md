@@ -46,10 +46,15 @@ To download the Arduino IDE, please go to this link and follow the instructions 
 <br />
 After the installation completes, the following screen should open:<br />
 <img src="https://user-images.githubusercontent.com/79154150/193323916-6e1e32f8-ae55-4ebe-b154-9a49a6ea444c.png" width="600"><br />
-
-
 <br />  
 
+Once the IDE opens, we need to configure the settings to upload to the correct board. First, lets set the board.<br />
+<br />
+Assuming you are using just an Arduino Uno, go to Tools -> Board -> Arduino AVR Boards -> Arduino Uno. This will configure the IDE to upload to Arduino Uno boards. For different types of boards, like the Arduino Mega we will be using for the project, simply change the board selection to Arduino Mega or Mega 2560. <br />
+<br />
+**Note: This process extends to "knockoff" boards as well, like an Elegoo, as long as the chip is the same it will work**<br />
+<br />
+Next, we need to set the COM port our board is connected to. This will set up serial communication to upload the code to the microcontroller. To do this, go to Tools -> Ports -> Select the COM port of the board. **The COM port for the Arduino will not show up if it is not plugged in.** 
 ## Important Functions
 
 ## Programming Blink
