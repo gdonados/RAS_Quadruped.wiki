@@ -1,4 +1,5 @@
 # Baseline Programming Information
+To be written.
 
 # General Arduino Tutorial
 This folder is intended for those with little to no programming or Arduino knowledge as a quick start to some devices being used on the project.
